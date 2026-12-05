@@ -1,0 +1,20 @@
+# data and run folders
+auto_runs/
+blender_runs/
+images/
+labels/
+real_dataset/
+runs/
+unet_runs/
+unseen_real_images/
+blender_dataset/
+test_dataset/
+
+# model weights
+*.pt
+*.pth
+
+# python
+__pycache__/
+.venv/
+venv/
