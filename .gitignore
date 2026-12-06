@@ -9,6 +9,7 @@ unet_runs/
 unseen_real_images/
 blender_dataset/
 test_dataset/
+unseen/
 
 # model weights
 *.pt

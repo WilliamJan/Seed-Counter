@@ -24,3 +24,4 @@ Counts seeds with pre-trained YOLO26 or custom U-Net segmentation models, traine
 - Document and comment files
 - Experiment training with both renders and real
 - Add comparison of render and real in `README.md`
+- Add more classes
